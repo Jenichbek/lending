@@ -1,7 +1,7 @@
 {
     "functions": {
         "api/webhook/py": {
-            "maxDuortion": 10
+            "maxDuration": 10
         }
     }
 }
